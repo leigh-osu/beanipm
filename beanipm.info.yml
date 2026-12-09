@@ -1,0 +1,14 @@
+name: 'Bean IPM'
+type: theme
+description: 'Bean IPM (Legume ipmPIPE Diagnostic Series). Carries the look of the D7 Omega subtheme "bean" without the Omega grid framework.'
+core_version_requirement: ^10 || ^11
+base theme: stable9
+screenshot: screenshot.png
+version: '1.0.0'
+# Region names follow the D7 theme where a D7 region was in use.
+regions:
+  branding: Branding
+  menu: Menu
+  content: Content
+libraries:
+  - beanipm/global

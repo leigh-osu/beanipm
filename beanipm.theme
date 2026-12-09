@@ -1,0 +1,18 @@
+<?php
+
+/**
+ * @file
+ * Bean IPM theme hooks.
+ */
+
+/**
+ * Implements hook_preprocess_HOOK() for html.
+ *
+ * Pages sit in a white panel on the patterned background; listings do not
+ * (their groups are the panels). D7 addressed this as body.page-node.
+ */
+function beanipm_preprocess_html(array &$variables): void {
+  if (\Drupal::routeMatch()->getRouteName() === 'entity.node.canonical') {
+    $variables['attributes']['class'][] = 'page-node';
+  }
+}

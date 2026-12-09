@@ -1,0 +1,12 @@
+{#
+/**
+ * @file
+ * Page title. Nothing at all when the page has none (the home page), where
+ * the stock template would leave an empty heading.
+ */
+#}
+{{ title_prefix }}
+{% if title|render|striptags|trim %}
+  <h1{{ title_attributes }}>{{ title }}</h1>
+{% endif %}
+{{ title_suffix }}

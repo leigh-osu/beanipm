@@ -1,0 +1,25 @@
+{#
+/**
+ * @file
+ * Page layout: branding, menu, content.
+ *
+ * The D7 theme laid these out on Omega's 12-column 960 grid, each in the
+ * middle ten columns; the same columns are a CSS grid here (see
+ * css/beanipm.css). D7 had no sidebar or footer blocks.
+ */
+#}
+<div class="page" id="page">
+  <header class="section-header" role="banner">
+    <div class="bean-container">
+      <div class="region-branding">{{ page.branding }}</div>
+      <div class="region-menu">{{ page.menu }}</div>
+    </div>
+  </header>
+
+  <main class="section-content" role="main">
+    <a id="main-content" tabindex="-1"></a>
+    <div class="bean-container">
+      <div class="region-content">{{ page.content }}</div>
+    </div>
+  </main>
+</div>
